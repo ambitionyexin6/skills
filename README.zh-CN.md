@@ -24,7 +24,7 @@
 
 [订阅 Newsletter](https://www.aihero.dev/s/skills-newsletter)
 
-## 安装（30 秒完成设置）
+## 安装（30秒完成设置）
 
 插件会自动更新。[skills.sh](https://skills.sh/mattpocock/skills) 会把可编辑的文件复制到你的项目里，之后由你手动更新。每个 agent 只选一种安装方式，因为两种都装会让每个 skill 出现两次。
 
